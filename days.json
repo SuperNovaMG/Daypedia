@@ -1932,6 +1932,54 @@
   "fact_hi": "6 aur 9 saal ke Sahibzadon ne jaan se upar dharm chuna."
  },
  {
+  "d": "12-27",
+  "name": "International Day of Epidemic Preparedness",
+  "cat": "international",
+  "emoji": "🛡️",
+  "why_en": "A UN day to stay ready for epidemics, with lessons from COVID-19.",
+  "why_hi": "Mahamariyon ke liye taiyaar rehne ka UN din — COVID-19 ke sabak ke saath.",
+  "who_en": "United Nations, since 2020.",
+  "who_hi": "United Nations, 2020 se.",
+  "fact_en": "27 December is also Louis Pasteur's birthday — a pioneer of vaccines.",
+  "fact_hi": "27 December Louis Pasteur ka janamdin bhi hai — vaccine ke agradoot."
+ },
+ {
+  "d": "12-28",
+  "name": "Ratan Tata Birth Anniversary",
+  "cat": "national",
+  "emoji": "🎂",
+  "why_en": "India remembers Ratan Tata, the industrialist who led the Tata Group with humility.",
+  "why_hi": "Bharat Ratan Tata ko yaad karta hai — Tata Group ko saadgi se aage badhane wale udyogpati.",
+  "who_en": "Born 28 December 1937 in Bombay.",
+  "who_hi": "28 December 1937 ko Bombay me janm.",
+  "fact_en": "He received the Padma Vibhushan, India's second-highest civilian honour, in 2008.",
+  "fact_hi": "Unhe 2008 me Padma Vibhushan mila — Bharat ka dusra sabse bada nagrik samman."
+ },
+ {
+  "d": "12-29",
+  "name": "International Cello Day",
+  "cat": "fun",
+  "emoji": "🎻",
+  "why_en": "A day for the deep, soulful sound of the cello and the people who play it.",
+  "why_hi": "Cello ki gehri, dil ko chhoone wali awaaz aur use bajane walon ka din.",
+  "who_en": "Marked on cellist Pablo Casals' birthday, born 1876.",
+  "who_hi": "Cellist Pablo Casals ke janamdin par manaya jata hai, janm 1876.",
+  "fact_en": "Casals played the cello in public well into his nineties.",
+  "fact_hi": "Casals ne nabbe ki umr ke baad bhi public me cello bajaya."
+ },
+ {
+  "d": "12-30",
+  "name": "Netaji Flag Hoisting Anniversary",
+  "cat": "national",
+  "emoji": "🇮🇳",
+  "why_en": "Netaji Subhas Chandra Bose hoisted the tricolour at Port Blair on this day in 1943.",
+  "why_hi": "1943 me is din Netaji Subhas Chandra Bose ne Port Blair me tiranga fehraya tha.",
+  "who_en": "Commemorated in the Andaman and Nicobar Islands.",
+  "who_hi": "Andaman aur Nicobar Dweep me manaya jata hai.",
+  "fact_en": "The flag was hoisted at the Gymkhana Ground in Port Blair, now Sri Vijaya Puram.",
+  "fact_hi": "Jhanda Port Blair ke Gymkhana Ground me fehraya gaya tha — aaj ka Sri Vijaya Puram."
+ },
+ {
   "d": "12-31",
   "name": "New Year's Eve",
   "cat": "fun",
